@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "GoHealthy",
+    "slug": "gohealthy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#27AE60"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gohealthy.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#27AE60"
+      },
+      "package": "com.gohealthy.app"
+    }
+  }
+}
